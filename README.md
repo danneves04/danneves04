@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Danilo Neves
 
-<!--
-**danneves04/danneves04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Olá! Meu nome é **Danilo Neves**, sou estudante de **Sistemas de Informação** e viciado por tecnologia.
 
-Here are some ideas to get you started:
+Atualmente estou focado em evoluir meus conhecimentos em **desenvolvimento**, **lógica de programação** e **suporte técnico**, sempre buscando aprender e colocar em prática meus conhecimentos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Estudando Java, C# e SQL e Python
+- 🛠️ Conhecimento em Hardware e Manutenção de Computadores
+- 📚 Sempre aprendendo algo novo na área de TI
+- 📫 Contato: daniloneves1994@gmail.com
+
+---
+
+## 🚀 Principais Tecnologias
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![C#](https://img.shields.io/badge/CSharp-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
